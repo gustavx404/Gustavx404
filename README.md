@@ -14,7 +14,7 @@
 
 <!-- PROFILE_METRICS_START -->
 - **6** stars earned
-- **20** public repositories
+- **19** public repositories
 - **18** followers
 - On GitHub since **2018**
 
